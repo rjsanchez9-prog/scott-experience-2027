@@ -28,6 +28,11 @@ MAPPING = OrderedDict([
     ("addict gravel 10 camo",     ("gravel", "Addict Gravel", "10",       "427613", "8547", "gravel-10-lupine-grey.jpg")),
 ])
 SIZE_ORDER = ["XXS", "XS", "S", "M", "L", "XL", "XXL"]
+# Unidades anadidas a la flota despues del Excel original (clave del MAPPING -> {talla: unidades}).
+# Se SUMAN a lo que diga el Excel. Aqui: Addict Gravel 20 negra, talla XS (1 ud, nov 2026).
+EXTRA_STOCK = {
+    "addict gravel 20 negra": {"XS": 1},
+}
 
 
 def read_xlsx_rows(path):
@@ -63,6 +68,10 @@ def main():
         stock[model][size] = stock[model].get(size, 0) + qty
         if cells.get("F"):
             pedal[model] = cells["F"]
+
+    for key, extra in EXTRA_STOCK.items():
+        for size, qty in extra.items():
+            stock[key][size] = stock[key].get(size, 0) + qty
 
     # 2) datos oficiales desde el pricat
     pricat = list(csv.DictReader(open(PRICAT, encoding="utf-8-sig"), delimiter=";"))

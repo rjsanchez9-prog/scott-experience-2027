@@ -57,6 +57,7 @@ window.SCOTT_DATA = {
       "img": "assets/img/bikes/gravel-20-watery-black.jpg",
       "pedal": "SPD",
       "sizes": {
+        "XS": 1,
         "S": 1,
         "M": 3,
         "L": 1,

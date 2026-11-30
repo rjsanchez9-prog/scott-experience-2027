@@ -95,32 +95,6 @@ window.SCOTT_DATA = {
   ],
   "sessions": [
     {
-      "id": "2026-12-11_algeciras_mtb_0930",
-      "date": "2026-12-11",
-      "weekday": "Viernes",
-      "city": "Algeciras",
-      "store": "Special Bikes",
-      "type": "mtb",
-      "period": "Mañana",
-      "start": "09:30",
-      "end": "11:00",
-      "arrive": "09:00",
-      "mapUrl": "https://maps.app.goo.gl/Sm2qDsy3iYJcYGqA6"
-    },
-    {
-      "id": "2026-12-11_algeciras_gravel_1130",
-      "date": "2026-12-11",
-      "weekday": "Viernes",
-      "city": "Algeciras",
-      "store": "Special Bikes",
-      "type": "gravel",
-      "period": "Mañana",
-      "start": "11:30",
-      "end": "13:00",
-      "arrive": "11:00",
-      "mapUrl": "https://maps.app.goo.gl/Sm2qDsy3iYJcYGqA6"
-    },
-    {
       "id": "2026-12-12_malaga_mtb_1000",
       "date": "2026-12-12",
       "weekday": "Sábado",
@@ -330,15 +304,6 @@ window.SCOTT_DATA = {
     }
   ],
   "days": [
-    {
-      "date": "2026-12-11",
-      "weekday": "Viernes",
-      "city": "Algeciras",
-      "store": "Special Bikes",
-      "logo": "assets/img/stores/special-bikes.png",
-      "logoBg": "#ffffff",
-      "mapUrl": "https://maps.app.goo.gl/Sm2qDsy3iYJcYGqA6"
-    },
     {
       "date": "2026-12-12",
       "weekday": "Sábado",

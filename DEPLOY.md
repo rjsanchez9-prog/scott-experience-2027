@@ -106,3 +106,8 @@ Los avisos a organizador y coordinadores marcan una reserva como **PRUEBA** cuan
 - Código: sección «CORREOS CON LA IMAGEN DE LA LANDING» al final de `Code.gs` (`mailShell_`, `mailItemCard_`, `confirmationHtml_`, `reminderHtml_`, `verificationHtml_`, `teamHtml_`). Todo texto de usuario se escapa (`esc_`).
 - Imágenes: se sirven desde la propia web (`assets/img/email/` y `assets/img/stores/`), así que **la web debe estar publicada** para que se vean. `STORE_LOGOS` y la imagen de cada bici (`BIKES[...].img`) se generan con `tools/build_data.py`.
 - Vista previa: la función `pruebaCorreos` (editor de Apps Script) envía una muestra de cada correo **solo al organizador**, sin crear reservas ni avisar a nadie más. Después, borrar esos correos de la bandeja.
+
+## Unidades añadidas a la flota después del Excel (v13)
+
+Las unidades que se suman a la flota tras el Excel original se declaran en `EXTRA_STOCK` de `tools/build_data.py` (se SUMAN a lo del Excel). Después: `python3 -I tools/build_data.py`, subir el repo y, en el editor de Apps Script, cambiar la línea `var STOCK = ...` (o pegar el bloque generado entre `// <STOCK-BEGIN>` y `// <STOCK-END>`), guardar y publicar una versión nueva de la implementación.
+Ejemplo ya aplicado (30-nov-2026): Addict Gravel 20 negra (Watery Black), talla XS, 1 unidad, disponible en todas las sesiones de gravel.

@@ -101,7 +101,7 @@ def main():
 
     # 3) sesiones: un test de MTB y uno de gravel por dia/tienda
     days = [
-        ("2026-12-11", "Viernes", "Algeciras", "Special Bikes"),
+        # Algeciras (Special Bikes, viernes 11) eliminado: finalmente no hay test alli; el test arranca el sabado 12.
         ("2026-12-12", "Sábado",  "Málaga",    "Bike Philosophy"),
         ("2026-12-13", "Domingo", "Málaga",    "Bike Philosophy"),
         ("2026-12-14", "Lunes",   "Córdoba",   "Córdoba Bike"),

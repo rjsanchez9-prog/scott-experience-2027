@@ -48,7 +48,7 @@ var NOTIFY_COORDINATORS = true;
 
 // Dias cuyas reservas AUN NO estan abiertas (fecha yyyy-MM-dd). La web los muestra como "Proximamente" y el servidor rechaza cualquier reserva de ese dia.
 // Para abrirlos: quitar la fecha (dejar {}), guardar y publicar una VERSION NUEVA de la implementacion. No hace falta tocar la web.
-var BLOCKED_DATES = { '2026-12-13': true };   // Bike Philosophy (Malaga), domingo 13: bloqueado hasta nuevo aviso
+var BLOCKED_DATES = { '2026-12-12': true, '2026-12-13': true };   // Bike Philosophy (Malaga): sabado 12 cerrado (11-dic) y domingo 13 bloqueado hasta nuevo aviso
 // ==================================
 
 // <STOCK-BEGIN> generado por tools/build_data.py
